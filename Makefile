@@ -1,3 +1,8 @@
+
+.PHONY: default
+
+default: feel-nothing.png
+
 zoloft.png:
 	wget https://www.zoloft.com/-/media/Project/Common/ZoloftCom/home-page/zoloft-sertraline-hcl-logo.png
 
